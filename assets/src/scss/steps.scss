@@ -1,0 +1,16 @@
+#steps-block {
+
+    .step {
+        background: white;
+        box-shadow: -47px 58px 136px 0 rgba(0,0,0,.09);
+        &-number {
+            width: 65px;
+            height: 65px;
+            line-height: 65px;
+            border-radius: 50%;
+            color: #0b1c1f;
+            background: none;
+            border: 1px solid $primary;
+        }
+    }
+}

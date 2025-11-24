@@ -1,0 +1,140 @@
+// --------------------
+// Include Fonts Here
+// --------------------
+@font-face {
+    font-family: 'Averta-Regular';
+    src: url('../../fonts/Averta-Regular.woff2') format('woff2'),
+    url('../../fonts/Averta-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Averta-Bold';
+    src: url('../../fonts/Averta-Regular.woff2') format('woff2'),
+    url('../../fonts/Averta-Regular.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Quincy CF';
+    src: url('../../fonts/QuincyCF-Black.woff2') format('woff2'),
+        url('../../fonts/QuincyCF-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('../../fonts/Raleway-Bold.woff2') format('woff2'),
+        url('../../fonts/Raleway-Bold.woff') format('woff');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('../../fonts/Raleway-Regular.woff2') format('woff2'),
+        url('../../fonts/Raleway-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+$headings-font: 'Quincy CF', sans-serif;
+$body-font: 'Raleway', sans-serif;
+
+// --------------------
+//  Include Basic Typography
+// --------------------
+
+:root {
+    font-size: 50%;  //1rem = 8px
+    @include media-breakpoint-up(md) {
+        font-size: 56.25%; //1rem = 9px
+    }
+    @include media-breakpoint-up(lg) {
+        font-size: 62.5%; // 1rem = 10px
+    }
+}
+
+html, body {
+    @include font-smoothing('on');
+    font-size: 1.8rem; //Laptop: 20px, Ipads: 18px, Mobiles: 16px
+    line-height: 1.6;
+    font-family: $body-font;
+}
+
+p {
+    margin-bottom: 1.6rem;
+}
+
+// Headline padding
+h1, .h1, 
+h2, .h2,
+h3, .h3,
+h4, .h4,
+h5, .h5,
+h6, .h6 {
+    line-height: 1;
+    margin-bottom: 2rem;
+    font-family: $headings-font;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+h1, .h1 {
+    font-size: 3.5rem;  //Laptop: 50px, Ipads: 45px, Mobiles: 40px
+
+    @include media-breakpoint-up(md) {
+        font-size: 5.5rem;  //Laptop: 50px, Ipads: 45px, Mobiles: 40px
+    }
+}
+
+h2, .h2 {
+    font-size: 4.05rem;  //Laptop: 46px, Ipads: 41.4px, Mobiles: 36.8px
+    position: relative;
+    padding-bottom: 3.7rem;
+    margin-bottom: 3.3rem;
+
+    &::after {
+        display: block;
+        content: '';
+        width: 97px;
+        height: 1px;
+        background: black;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+    }
+}
+
+h3, .h3 {
+    font-size: 3rem;  //Laptop: 30px, Ipads: 27px, Mobiles: 24px
+}
+
+h4, .h4 {
+    font-size: 2.4rem;  //Laptop: 24px, Ipads: 21.6px, Mobiles: 19.2px
+}
+
+h5, .h5 {
+    font-size: 2rem;  //Laptop: 20px, Ipads: 18px, Mobiles: 16px
+}
+
+h6, .h6 {
+    font-size: 1.8rem;  //Laptop: 18px, Ipads: 16.2px, Mobiles: 14.4px
+}
+
+// Hero Specific Font Sizes
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+}
+
+.subheadline {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
